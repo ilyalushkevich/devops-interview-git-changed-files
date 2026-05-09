@@ -1,4 +1,4 @@
-# Minimal FastAPI TODO API project for DevOps interview practice.
+# Minimal FastAPI TODO API project
 
 ## What is included
 
