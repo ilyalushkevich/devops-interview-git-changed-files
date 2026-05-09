@@ -15,17 +15,22 @@
 ## Project structure
 
 ```text
-src/
-  app/
-    main.py
-    api/routes.py
-    core/config.py
-    core/logger.py
-    services/todo_service.py
-    models/todo.py
-tests/test_api.py
-requirements.txt
-README.md
+.
+├── src/
+│   ├── api/
+│   │   └── routes.py
+│   ├── core/
+│   │   ├── config.py
+│   │   └── logger.py
+│   ├── main.py
+│   ├── models/
+│   │   └── todo.py
+│   └── services/
+│       └── todo_service.py
+├── tests/
+│   └── test_api.py
+├── requirements.txt
+└── README.md
 ```
 
 ## Run locally
