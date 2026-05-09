@@ -5,8 +5,10 @@
 - FastAPI application with simple in-memory TODO storage.
 - Endpoints:
   - `GET /todos`
+  - `GET /todos?completed=true|false`
   - `POST /todos`
   - `DELETE /todos/{todo_id}`
+  - `PATCH /todos/{todo_id}/complete`
   - `GET /health`
 - Request logging middleware.
 - Basic tests for API behavior.
@@ -45,7 +47,7 @@ pip install -r requirements.txt
 3. Run the API:
 
 ```bash
-uvicorn src.app.main:app --reload
+uvicorn src.main:app --reload
 ```
 
 ## Example requests
@@ -62,6 +64,18 @@ List TODOs:
 
 ```bash
 curl http://127.0.0.1:8000/todos
+```
+
+Complete TODO:
+
+```bash
+curl -X PATCH http://127.0.0.1:8000/todos/1/complete
+```
+
+List only completed TODOs:
+
+```bash
+curl "http://127.0.0.1:8000/todos?completed=true"
 ```
 
 Health check:
